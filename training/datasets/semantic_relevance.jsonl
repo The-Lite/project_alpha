@@ -1,0 +1,93 @@
+{"id": "SEM-001", "query": "lait", "candidate": "Lait 2 %", "relevant": true, "category": "generic"}
+{"id": "SEM-002", "query": "lait", "candidate": "Laitue romaine", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-003", "query": "lait", "candidate": "Yogourt grec nature", "relevant": false, "category": "related_product"}
+{"id": "SEM-004", "query": "beurre", "candidate": "Beurre salé", "relevant": true, "category": "generic"}
+{"id": "SEM-005", "query": "beurre", "candidate": "Beurre d'arachide crémeux", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-006", "query": "beurre", "candidate": "Croissants au beurre", "relevant": false, "category": "ingredient"}
+{"id": "SEM-007", "query": "poulet", "candidate": "Poulet entier frais", "relevant": true, "category": "generic"}
+{"id": "SEM-008", "query": "poulet", "candidate": "Poitrine de poulet désossée sans peau", "relevant": true, "category": "generic"}
+{"id": "SEM-009", "query": "poulet", "candidate": "Pilons de poulet", "relevant": true, "category": "generic"}
+{"id": "SEM-010", "query": "poulet", "candidate": "Hauts de cuisse de poulet désossés", "relevant": true, "category": "generic"}
+{"id": "SEM-011", "query": "poulet", "candidate": "Croquettes de poulet panées", "relevant": false, "category": "preparation"}
+{"id": "SEM-012", "query": "poulet", "candidate": "Dinde entière surgelée", "relevant": false, "category": "related_product"}
+{"id": "SEM-013", "query": "blanc de poulet", "candidate": "Poitrine de poulet désossée sans peau", "relevant": true, "category": "synonym"}
+{"id": "SEM-014", "query": "blanc de poulet", "candidate": "Poitrines de poulet avec os", "relevant": false, "category": "specificity"}
+{"id": "SEM-015", "query": "blanc de poulet", "candidate": "Cuisses de poulet entières", "relevant": false, "category": "wrong_cut"}
+{"id": "SEM-016", "query": "poitrine de poulet", "candidate": "Poitrine de poulet désossée sans peau", "relevant": true, "category": "exact"}
+{"id": "SEM-017", "query": "poitrine de poulet", "candidate": "Poitrines de poulet avec os", "relevant": true, "category": "generic"}
+{"id": "SEM-018", "query": "poitrine de poulet", "candidate": "Ailes de poulet", "relevant": false, "category": "wrong_cut"}
+{"id": "SEM-019", "query": "ailes de poulet", "candidate": "Ailes de poulet", "relevant": true, "category": "exact"}
+{"id": "SEM-020", "query": "ailes de poulet", "candidate": "Pilons de poulet", "relevant": false, "category": "wrong_cut"}
+{"id": "SEM-021", "query": "ailes de poulet", "candidate": "Ailes de poulet assaisonnées", "relevant": false, "category": "preparation"}
+{"id": "SEM-022", "query": "viande hachée", "candidate": "Bœuf haché mi-maigre", "relevant": true, "category": "synonym"}
+{"id": "SEM-023", "query": "viande hachée", "candidate": "Bœuf haché maigre", "relevant": true, "category": "generic"}
+{"id": "SEM-024", "query": "viande hachée", "candidate": "Rôti de palette de bœuf", "relevant": false, "category": "wrong_cut"}
+{"id": "SEM-025", "query": "viande hachée", "candidate": "Saucisses de porc à l'érable", "relevant": false, "category": "preparation"}
+{"id": "SEM-026", "query": "bœuf haché maigre", "candidate": "Bœuf haché maigre", "relevant": true, "category": "exact"}
+{"id": "SEM-027", "query": "bœuf haché maigre", "candidate": "Bœuf haché mi-maigre", "relevant": false, "category": "variant"}
+{"id": "SEM-028", "query": "saumon", "candidate": "Filets de saumon de l'Atlantique", "relevant": true, "category": "generic"}
+{"id": "SEM-029", "query": "saumon", "candidate": "Pavés de saumon de l'Atlantique", "relevant": true, "category": "generic"}
+{"id": "SEM-030", "query": "saumon", "candidate": "Filets de truite arc-en-ciel", "relevant": false, "category": "related_product"}
+{"id": "SEM-031", "query": "saumon", "candidate": "Filets de tilapia", "relevant": false, "category": "related_product"}
+{"id": "SEM-032", "query": "poisson", "candidate": "Filets de goberge surgelés", "relevant": true, "category": "generic"}
+{"id": "SEM-033", "query": "poisson", "candidate": "Filets de tilapia", "relevant": true, "category": "generic"}
+{"id": "SEM-034", "query": "poisson", "candidate": "Crevettes cuites décortiquées", "relevant": false, "category": "related_product"}
+{"id": "SEM-035", "query": "poisson", "candidate": "Bâtonnets de poisson panés", "relevant": false, "category": "preparation"}
+{"id": "SEM-036", "query": "oeufs", "candidate": "Œufs gros", "relevant": true, "category": "normalization"}
+{"id": "SEM-037", "query": "yoghourt nature", "candidate": "Yogourt grec nature", "relevant": true, "category": "synonym"}
+{"id": "SEM-038", "query": "yoghourt nature", "candidate": "Yogourt grec vanille", "relevant": false, "category": "variant"}
+{"id": "SEM-039", "query": "fromage", "candidate": "Fromage cheddar doux", "relevant": true, "category": "generic"}
+{"id": "SEM-040", "query": "fromage", "candidate": "Fromage mozzarella", "relevant": true, "category": "generic"}
+{"id": "SEM-041", "query": "cheddar fort", "candidate": "Fromage cheddar fort", "relevant": true, "category": "exact"}
+{"id": "SEM-042", "query": "cheddar fort", "candidate": "Fromage cheddar doux", "relevant": false, "category": "variant"}
+{"id": "SEM-043", "query": "cheddar fort", "candidate": "Fromage mozzarella", "relevant": false, "category": "related_product"}
+{"id": "SEM-044", "query": "pommes", "candidate": "Pommes McIntosh", "relevant": true, "category": "generic"}
+{"id": "SEM-045", "query": "pommes", "candidate": "Pommes Gala", "relevant": true, "category": "generic"}
+{"id": "SEM-046", "query": "pommes", "candidate": "Pommes Honeycrisp", "relevant": true, "category": "generic"}
+{"id": "SEM-047", "query": "pommes", "candidate": "Pommes de terre jaunes", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-048", "query": "pommes", "candidate": "Jus de pomme", "relevant": false, "category": "preparation"}
+{"id": "SEM-049", "query": "patates", "candidate": "Pommes de terre jaunes", "relevant": true, "category": "regional"}
+{"id": "SEM-050", "query": "patates", "candidate": "Pommes de terre grelots", "relevant": true, "category": "regional"}
+{"id": "SEM-051", "query": "patates", "candidate": "Patates douces", "relevant": false, "category": "variant"}
+{"id": "SEM-052", "query": "patates", "candidate": "Frites coupe régulière surgelées", "relevant": false, "category": "preparation"}
+{"id": "SEM-053", "query": "bleuets", "candidate": "Bleuets", "relevant": true, "category": "exact"}
+{"id": "SEM-054", "query": "bleuets", "candidate": "Muffins aux bleuets", "relevant": false, "category": "ingredient"}
+{"id": "SEM-055", "query": "raisins", "candidate": "Raisins verts sans pépins", "relevant": true, "category": "generic"}
+{"id": "SEM-056", "query": "raisins", "candidate": "Céréales de son aux raisins", "relevant": false, "category": "ingredient"}
+{"id": "SEM-057", "query": "melon d’eau", "candidate": "Melon d'eau sans pépins", "relevant": true, "category": "normalization"}
+{"id": "SEM-058", "query": "pastèque", "candidate": "Melon d'eau sans pépins", "relevant": true, "category": "synonym"}
+{"id": "SEM-059", "query": "pâtes", "candidate": "Spaghetti", "relevant": true, "category": "generic"}
+{"id": "SEM-060", "query": "pâtes", "candidate": "Penne rigate", "relevant": true, "category": "generic"}
+{"id": "SEM-061", "query": "pâtes", "candidate": "Macaroni coupé", "relevant": true, "category": "generic"}
+{"id": "SEM-062", "query": "pâtes", "candidate": "Sauce tomate marinara", "relevant": false, "category": "related_product"}
+{"id": "SEM-063", "query": "pâtes", "candidate": "Farine tout usage", "relevant": false, "category": "related_product"}
+{"id": "SEM-064", "query": "spaghetti", "candidate": "Spaghetti", "relevant": true, "category": "exact"}
+{"id": "SEM-065", "query": "spaghetti", "candidate": "Macaroni coupé", "relevant": false, "category": "variant"}
+{"id": "SEM-066", "query": "tomates", "candidate": "Tomates en grappe", "relevant": true, "category": "generic"}
+{"id": "SEM-067", "query": "tomates", "candidate": "Sauce tomate basilic", "relevant": false, "category": "preparation"}
+{"id": "SEM-068", "query": "gruau", "candidate": "Flocons d'avoine à cuisson rapide", "relevant": true, "category": "regional"}
+{"id": "SEM-069", "query": "gruau", "candidate": "Flocons d'avoine à l'ancienne", "relevant": true, "category": "regional"}
+{"id": "SEM-070", "query": "gruau", "candidate": "Céréales de flocons de maïs", "relevant": false, "category": "related_product"}
+{"id": "SEM-071", "query": "riz basmati", "candidate": "Riz basmati", "relevant": true, "category": "exact"}
+{"id": "SEM-072", "query": "riz basmati", "candidate": "Riz blanc à grain long", "relevant": false, "category": "variant"}
+{"id": "SEM-073", "query": "pain blanc", "candidate": "Pain blanc tranché", "relevant": true, "category": "exact"}
+{"id": "SEM-074", "query": "pain blanc", "candidate": "Pain de blé entier tranché", "relevant": false, "category": "variant"}
+{"id": "SEM-075", "query": "pain blanc", "candidate": "Pains à hot-dog", "relevant": false, "category": "wrong_form"}
+{"id": "SEM-076", "query": "légumes surgelés", "candidate": "Mélange de légumes surgelés", "relevant": true, "category": "generic"}
+{"id": "SEM-077", "query": "légumes surgelés", "candidate": "Petits pois surgelés", "relevant": true, "category": "generic"}
+{"id": "SEM-078", "query": "légumes surgelés", "candidate": "Maïs en grains surgelé", "relevant": true, "category": "generic"}
+{"id": "SEM-079", "query": "légumes surgelés", "candidate": "Carottes", "relevant": false, "category": "missing_constraint"}
+{"id": "SEM-080", "query": "légumes surgelés", "candidate": "Tourtière traditionnelle surgelée", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-081", "query": "liqueur", "candidate": "Boisson gazeuse cola", "relevant": true, "category": "regional"}
+{"id": "SEM-082", "query": "liqueur", "candidate": "Boisson gazeuse citron-lime", "relevant": true, "category": "regional"}
+{"id": "SEM-083", "query": "liqueur", "candidate": "Jus de pomme", "relevant": false, "category": "related_product"}
+{"id": "SEM-084", "query": "liqueur", "candidate": "Eau de source", "relevant": false, "category": "related_product"}
+{"id": "SEM-085", "query": "jus d’orange sans pulpe", "candidate": "Jus d'orange sans pulpe", "relevant": true, "category": "normalization"}
+{"id": "SEM-086", "query": "jus d’orange sans pulpe", "candidate": "Jus d'orange avec pulpe", "relevant": false, "category": "variant"}
+{"id": "SEM-087", "query": "jus d’orange sans pulpe", "candidate": "Oranges navel", "relevant": false, "category": "wrong_form"}
+{"id": "SEM-088", "query": "beurre de cacahuète", "candidate": "Beurre d'arachide crémeux", "relevant": true, "category": "synonym"}
+{"id": "SEM-089", "query": "beurre de cacahuète", "candidate": "Beurre salé", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-090", "query": "laitue", "candidate": "Laitue romaine", "relevant": true, "category": "generic"}
+{"id": "SEM-091", "query": "laitue", "candidate": "Lait 2 %", "relevant": false, "category": "lexical_collision"}
+{"id": "SEM-092", "query": "chips", "candidate": "Croustilles nature", "relevant": true, "category": "regional"}
+{"id": "SEM-093", "query": "chips", "candidate": "Frites coupe régulière surgelées", "relevant": false, "category": "related_product"}

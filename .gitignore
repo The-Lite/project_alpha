@@ -1,0 +1,52 @@
+# Secrets. .env.example is the placeholder-only template and IS tracked;
+# every other .env* variant holds real values and must never be committed.
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+.vev/
+
+# Python
+__pycache__/
+
+# Local experiment outputs and caches (analysis, embeddings, evaluation CSVs)
+runtime/
+
+# MLflow store: local only. It holds the run history and prompt registry.
+# The prompt texts are versioned in training/prompts/, and
+# training/experiments/register_prompt.py registers them in a new database.
+# Run history exists only locally.
+mlruns/
+mlflow.db
+mlflow.db.backup-*
+NEXT_STEPS.md
+Alpha_Synthetic_Flyers.zip
+KEYS_FOR_THE_VIDEO.md
+
+# Video script, recordings and their environment
+video/
+.claude
+*.zip
+
+# Save Point channel brand: logo, YouTube images, video intro
+brand/
+
+# Local notes and tickets: kept on this computer, not published
+/docs/
+/ticket/
+/PROJECT_ALPHA.md
+
+# Editor settings, flyer pages and empty placeholders: local only.
+# Remove a placeholder from this list once it has real content.
+/.vscode/
+/Alpha_Synthetic_Flyers/README.md
+/Alpha_Synthetic_Flyers/*/*.pdf
+/Alpha_Synthetic_Flyers/*/*.png
+/training/datasets/agent_scenarios_fr.jsonl
+/training/evaluation/scorers.py
+/training/experiments/evaluate_agent.py
+/training/prompts/agent_v1.txt
+PROJECT_ALPHA.md
+.pytest_cache

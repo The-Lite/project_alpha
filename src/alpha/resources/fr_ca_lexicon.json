@@ -1,0 +1,243 @@
+{
+  "_meta": {
+    "name": "fr_ca_lexicon",
+    "version": "1.0.0",
+    "language": "fr-CA (Quebec French), with fr-FR terms accepted as input",
+    "scope": [
+      "Two, and only two, relations are modelled.",
+      "`synonyms`: bidirectional lexical equivalence. Every term of a group",
+      "denotes the same grocery referent, so a query using any one of them may",
+      "be rewritten into any other. Includes Quebec/France register pairs and",
+      "accepted orthographic variants.",
+      "`hypernyms`: a DIRECTIONAL category -> member relation. A query for the",
+      "category may be widened to its members; a query for a member is NEVER",
+      "widened back to the category or to its siblings."
+    ],
+    "limits": [
+      "Retrieval vocabulary only. These entries make a product reachable; they",
+      "never assert that it answers the user's intent. Raw vs prepared, plain vs",
+      "flavoured, and generic vs inappropriate variant are decided downstream by",
+      "the semantic filter, not here.",
+      "Hand-curated and deliberately small (a few dozen entries covering the",
+      "grocery domain this project serves). It is not a general thesaurus and it",
+      "is not derived from the evaluation labels.",
+      "Member lists are illustrative, not exhaustive taxonomies. A missing member",
+      "costs recall; it never costs correctness.",
+      "Terms are stored in natural spelling and normalized at load time with the",
+      "same pipeline as queries and product names (accent folding, ligatures,",
+      "French plural simplification, stop-word removal)."
+    ]
+  },
+
+  "synonyms": [
+    {
+      "terms": ["patates", "pommes de terre"],
+      "register": "quebec",
+      "note": "'patates' is the ordinary spoken Quebec term; catalogues label the same produce 'pommes de terre'."
+    },
+    {
+      "terms": ["gruau", "flocons d'avoine", "avoine roulee"],
+      "register": "quebec",
+      "note": "In Quebec 'gruau' denotes rolled-oat porridge and the oats sold for it; packaging says 'flocons d'avoine'."
+    },
+    {
+      "terms": ["liqueur", "boisson gazeuse", "soda"],
+      "register": "quebec",
+      "note": "'liqueur' is the Quebec word for a sweet carbonated soft drink; packaging says 'boisson gazeuse'. (In fr-FR 'liqueur' means a spirit; that sense is out of scope for a grocery catalogue.)"
+    },
+    {
+      "terms": ["chips", "croustilles"],
+      "register": "quebec",
+      "note": "'croustilles' is the official Quebec term for potato chips; 'chips' is the common borrowing."
+    },
+    {
+      "terms": ["pasteque", "melon d'eau"],
+      "register": "france_to_quebec",
+      "note": "'melon d'eau' is the Quebec calque; 'pastèque' is the standard European French term."
+    },
+    {
+      "terms": ["beurre de cacahuete", "beurre d'arachide", "beurre de peanut"],
+      "register": "france_to_quebec",
+      "note": "Quebec labels say 'beurre d'arachide'; 'cacahuète' is European French and 'peanut' is the spoken borrowing."
+    },
+    {
+      "terms": ["yoghourt", "yogourt", "yaourt"],
+      "register": "orthographic",
+      "note": "Three accepted spellings of the same dairy product; Canadian labelling uses 'yogourt'."
+    },
+    {
+      "terms": ["blanc de poulet", "poitrine de poulet"],
+      "register": "culinary",
+      "note": "Butchery synonym for the breast cut. Whether a given breast product fits the request (bone-in, skin-on, seasoned) is left to the semantic filter."
+    },
+    {
+      "terms": ["ble d'inde", "mais"],
+      "register": "quebec",
+      "note": "'blé d'Inde' is the Quebec term for corn; packaging says 'maïs'."
+    },
+    {
+      "terms": ["feves", "haricots"],
+      "register": "quebec",
+      "note": "Quebec French commonly uses 'fèves' where catalogues print 'haricots'."
+    },
+    {
+      "terms": ["canneberges", "atocas"],
+      "register": "quebec",
+      "note": "'atoca' is the Quebec (Algonquian-derived) name for the cranberry."
+    },
+    {
+      "terms": ["breuvage", "boisson"],
+      "register": "quebec",
+      "note": "'breuvage' is the ordinary Quebec word for a drink."
+    },
+    {
+      "terms": ["creme glacee", "glace"],
+      "register": "france_to_quebec",
+      "note": "Quebec says 'crème glacée'; 'glace' is the European French term."
+    },
+    {
+      "terms": ["pain tranche", "pain en tranches"],
+      "register": "orthographic",
+      "note": "Two labellings of sliced bread."
+    },
+    {
+      "terms": ["mozzarella", "fromage mozzarella"],
+      "register": "culinary",
+      "note": "Cheese names are sold both bare and prefixed with 'fromage'."
+    },
+    {
+      "terms": ["cheddar", "fromage cheddar"],
+      "register": "culinary",
+      "note": "Same prefixing convention as mozzarella."
+    },
+    {
+      "terms": ["saucisse", "saucisses fraiches"],
+      "register": "culinary",
+      "note": "Fresh sausage, bare or qualified."
+    }
+  ],
+
+  "hypernyms": [
+    {
+      "category": "pates",
+      "members": [
+        "spaghetti", "penne", "macaroni", "fusilli", "rigatoni",
+        "linguine", "farfalle", "lasagne", "coquillettes", "nouilles",
+        "vermicelles", "orzo"
+      ],
+      "note": "Dry pasta shapes. A query for a shape must not widen back to every pasta, hence the directional relation."
+    },
+    {
+      "category": "viande hachee",
+      "members": [
+        "boeuf hache", "porc hache", "veau hache", "poulet hache",
+        "dinde hachee", "agneau hache", "melange de viandes hachees"
+      ],
+      "note": "Ground-meat products are labelled by species, never by the generic term the shopper uses."
+    },
+    {
+      "category": "poisson",
+      "members": [
+        "saumon", "truite", "tilapia", "goberge", "morue", "aiglefin",
+        "sole", "thon", "hareng", "maquereau", "fletan", "bar"
+      ],
+      "note": "Fish species sold as fillets or steaks. Shellfish are deliberately excluded: 'poisson' does not cover 'crevettes'."
+    },
+    {
+      "category": "fruits de mer",
+      "members": ["crevettes", "petoncles", "moules", "palourdes", "homard", "crabe", "calmar"],
+      "note": "Shellfish and molluscs, kept as a separate category from 'poisson'."
+    },
+    {
+      "category": "legumes",
+      "members": [
+        "carottes", "pois", "mais", "brocoli", "chou-fleur", "haricots",
+        "epinards", "oignons", "poivrons", "celeri", "courgettes",
+        "navets", "chou", "asperges", "champignons", "laitue",
+        "concombres", "tomates", "pommes de terre", "courge"
+      ],
+      "note": "Culinary vegetables as a grocery shopper means them. 'maïs' and 'pois' are botanically a grain and a legume, but both are sold and cooked as vegetables, which is the sense that matters here."
+    },
+    {
+      "category": "fruits",
+      "members": [
+        "pommes", "bananes", "oranges", "raisins", "fraises", "bleuets",
+        "framboises", "poires", "peches", "melon", "ananas", "kiwis",
+        "clementines", "pamplemousses", "avocats", "canneberges", "mangues"
+      ],
+      "note": "Culinary fruits."
+    },
+    {
+      "category": "volaille",
+      "members": ["poulet", "dinde", "canard", "oie", "poule"],
+      "note": "Poultry species."
+    },
+    {
+      "category": "agrumes",
+      "members": ["oranges", "clementines", "citrons", "limes", "pamplemousses", "mandarines"],
+      "note": "Citrus fruits."
+    },
+    {
+      "category": "produits laitiers",
+      "members": ["lait", "yogourt", "fromage", "beurre", "creme", "creme sure", "kefir"],
+      "note": "Dairy aisle."
+    },
+    {
+      "category": "cereales",
+      "members": [
+        "flocons d'avoine", "flocons de mais", "son", "granola",
+        "muesli", "gruau", "riz souffle"
+      ],
+      "note": "Breakfast cereals and the grains sold for them."
+    },
+    {
+      "category": "charcuterie",
+      "members": ["jambon", "bacon", "saucisson", "salami", "prosciutto", "mortadelle"],
+      "note": "Cured and sliced meats."
+    },
+    {
+      "category": "fines herbes",
+      "members": ["basilic", "persil", "coriandre", "thym", "romarin", "ciboulette", "menthe", "aneth"],
+      "note": "Fresh culinary herbs."
+    },
+    {
+      "category": "noix",
+      "members": ["amandes", "noix de cajou", "arachides", "pacanes", "noisettes", "pistaches", "noix de grenoble"],
+      "note": "Tree nuts and peanuts as sold in the snack and baking aisles."
+    },
+    {
+      "category": "agneau",
+      "members": ["gigot d'agneau", "cotelettes d'agneau", "epaule d'agneau"],
+      "note": "Lamb cuts; kept so that a species query reaches cut-labelled products."
+    },
+    {
+      "category": "boeuf",
+      "members": [
+        "boeuf hache", "bifteck", "contre-filet", "surlonge", "roti de palette",
+        "roti de boeuf", "cubes de boeuf", "faux-filet"
+      ],
+      "note": "Beef cuts and preparations labelled without the species word in some catalogues."
+    },
+    {
+      "category": "porc",
+      "members": [
+        "longe de porc", "cotelettes de porc", "filet de porc", "epaule de porc",
+        "cotes levees", "porc hache"
+      ],
+      "note": "Pork cuts."
+    },
+    {
+      "category": "pain",
+      "members": ["baguette", "bagels", "ciabatta", "pita", "naan", "miche"],
+      "note": "Bread products whose names omit the word 'pain'."
+    },
+    {
+      "category": "boissons",
+      "members": [
+        "jus", "boisson gazeuse", "eau", "eau de source", "the glace",
+        "cafe", "the", "limonade"
+      ],
+      "note": "Drinks aisle."
+    }
+  ]
+}

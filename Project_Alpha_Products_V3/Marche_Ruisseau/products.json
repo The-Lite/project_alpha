@@ -1,0 +1,302 @@
+[
+  {
+    "brand": "Élevage du Nord",
+    "name": "Poitrine de poulet désossée sans peau",
+    "price": 6.89,
+    "unit": "lb"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Poulet entier frais",
+    "price": 6.79,
+    "unit": "kg"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Ailes de poulet",
+    "price": 5.29,
+    "unit": "lb"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Poulet de grain entier",
+    "price": 9.49,
+    "unit": "kg"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Poitrine de poulet désossée sans peau",
+    "price": 15.99,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Bœuf haché mi-maigre",
+    "price": 5.79,
+    "unit": "lb"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Longe de porc désossée",
+    "price": 7.59,
+    "unit": "kg"
+  },
+  {
+    "brand": "Élevage du Nord",
+    "name": "Côtelettes de porc avec os",
+    "price": 8.29,
+    "unit": "kg"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Contre-filet de bœuf AAA",
+    "price": 14.99,
+    "unit": "lb"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Saucisses de porc à l'érable",
+    "price": 6.99,
+    "unit": "500 g"
+  },
+  {
+    "brand": "Capitaine Marin",
+    "name": "Filets de saumon de l'Atlantique",
+    "price": 11.69,
+    "unit": "lb"
+  },
+  {
+    "brand": "Capitaine Marin",
+    "name": "Crevettes cuites décortiquées",
+    "price": 9.59,
+    "unit": "340 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Filets de truite arc-en-ciel",
+    "price": 11.99,
+    "unit": "lb"
+  },
+  {
+    "brand": "Ferme Dorée",
+    "name": "Œufs gros",
+    "price": 4.39,
+    "unit": "12 unités"
+  },
+  {
+    "brand": "Ferme Dorée",
+    "name": "Lait 2 %",
+    "price": 4.79,
+    "unit": "2 L"
+  },
+  {
+    "brand": "Nordik",
+    "name": "Yogourt grec nature",
+    "price": 5.89,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Domaine Prairie",
+    "name": "Fromage cheddar doux",
+    "price": 7.09,
+    "unit": "400 g"
+  },
+  {
+    "brand": "Domaine Prairie",
+    "name": "Beurre salé",
+    "price": 6.29,
+    "unit": "454 g"
+  },
+  {
+    "brand": "Nordik",
+    "name": "Yogourt grec vanille",
+    "price": 5.79,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Potager Laurentin",
+    "name": "Carottes",
+    "price": 2.69,
+    "unit": "2 lb"
+  },
+  {
+    "brand": "Potager Laurentin",
+    "name": "Pommes de terre jaunes",
+    "price": 6.59,
+    "unit": "10 lb"
+  },
+  {
+    "brand": "Potager Laurentin",
+    "name": "Oignons jaunes",
+    "price": 3.09,
+    "unit": "3 lb"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Mesclun biologique",
+    "price": 4.99,
+    "unit": "142 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Courge musquée",
+    "price": 1.29,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Champignons blancs",
+    "price": 2.79,
+    "unit": "227 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Asperges vertes",
+    "price": 3.99,
+    "unit": "lb"
+  },
+  {
+    "brand": "Verger Boréal",
+    "name": "Pommes McIntosh",
+    "price": 4.79,
+    "unit": "3 lb"
+  },
+  {
+    "brand": "Verger Boréal",
+    "name": "Fraises",
+    "price": 4.99,
+    "unit": "454 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Bananes",
+    "price": 0.79,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Avocats Hass",
+    "price": 1.59,
+    "unit": "unité"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Poires Bosc",
+    "price": 2.29,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Canneberges fraîches",
+    "price": 3.49,
+    "unit": "340 g"
+  },
+  {
+    "brand": "Chef Maison",
+    "name": "Spaghetti",
+    "price": 2.69,
+    "unit": "900 g"
+  },
+  {
+    "brand": "Chef Maison",
+    "name": "Sauce tomate marinara",
+    "price": 3.39,
+    "unit": "650 mL"
+  },
+  {
+    "brand": "Belle Récolte",
+    "name": "Flocons d'avoine à cuisson rapide",
+    "price": 4.69,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Chef Maison",
+    "name": "Penne rigate",
+    "price": 2.79,
+    "unit": "900 g"
+  },
+  {
+    "brand": "Chef Maison",
+    "name": "Sauce tomate basilic",
+    "price": 3.49,
+    "unit": "650 mL"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Huile d'olive extra vierge",
+    "price": 13.99,
+    "unit": "1 L"
+  },
+  {
+    "brand": "Belle Récolte",
+    "name": "Flocons d'avoine à l'ancienne",
+    "price": 4.79,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Boulangerie du Nord",
+    "name": "Pain blanc tranché",
+    "price": 3.39,
+    "unit": "675 g"
+  },
+  {
+    "brand": "Boulangerie du Nord",
+    "name": "Pain de blé entier tranché",
+    "price": 3.99,
+    "unit": "675 g"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Baguette tradition",
+    "price": 3.29,
+    "unit": "300 g"
+  },
+  {
+    "brand": "Prairie Verte",
+    "name": "Petits pois surgelés",
+    "price": 3.49,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Prairie Verte",
+    "name": "Mélange de légumes surgelés",
+    "price": 4.59,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Tourtière traditionnelle surgelée",
+    "price": 12.99,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Montclair",
+    "name": "Boisson gazeuse cola",
+    "price": 8.79,
+    "unit": "12 x 355 mL"
+  },
+  {
+    "brand": "Rivière Bleue",
+    "name": "Eau de source",
+    "price": 5.39,
+    "unit": "24 x 500 mL"
+  },
+  {
+    "brand": "Soleil Pur",
+    "name": "Jus d'orange sans pulpe",
+    "price": 4.79,
+    "unit": "2 L"
+  },
+  {
+    "brand": "Soleil Pur",
+    "name": "Jus d'orange avec pulpe",
+    "price": 5.49,
+    "unit": "2 L"
+  },
+  {
+    "brand": "Maison Ruisseau",
+    "name": "Café moulu torréfaction moyenne",
+    "price": 9.99,
+    "unit": "340 g"
+  }
+]

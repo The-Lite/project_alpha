@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-alpha"
+version = "0.1.0"
+description = "AI-powered grocery shopping agent"
+readme = "README.md"
+
+# The project's own virtual environment (.vev) runs CPython 3.10.0, and the
+# code targets it: no 3.11-only syntax is used. Raise this only together
+# with the interpreter the experiments actually run on.
+requires-python = ">=3.10"
+
+dependencies = [
+    "anthropic>=2.0,<3.0",
+    "openai>=2.0,<3.0",
+    "pydantic>=2.0,<3.0",
+    "pydantic-settings>=2.0,<3.0",
+    "mlflow>=3.0,<4.0",
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "ortools>=9.10",
+    # Cuts the product drawings out of the store flyers.
+    "pillow>=10.0",
+    # Conversation workflow (graph, state, in-memory checkpointer).
+    "langgraph>=1.0,<2.0",
+    # Terminal interface.
+    "rich>=13.0",
+    # Retrieval R3 keeps its embedding index as an in-memory numpy array and
+    # scores it with numpy; `src.alpha.tools.retrieval` imports it eagerly.
+    # No vector database, and deliberately no torch / sentence-transformers.
+    "numpy>=1.26",
+    # R3's embedding client calls the AI Gateway over HTTPS and reads the
+    # credential from .env. Both are imported lazily, so a missing one
+    # degrades to EmbeddingUnavailableError rather than an import crash --
+    # but R3 is production code, so they are declared rather than relied on
+    # arriving transitively through mlflow.
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    # pytest 9.2.0 crashes with an INTERNALERROR ('NodeId' object has no
+    # attribute '_str_cache') on CPython 3.10 in this environment, before
+    # collecting a single test. Pinned below 9 until that is resolved.
+    "pytest>=8.3,<9",
+    "pytest-asyncio>=0.24",
+    # Used by FastAPI's test client.
+    "httpx>=0.27",
+    "ruff>=0.9",
+]
+
+# Running the experiment notebooks.
+experiments = [
+    "jupyterlab>=4.0",
+    "matplotlib>=3.6",
+    "pandas>=2.0",
+    "python-dotenv>=1.0",
+    # Executing a notebook headlessly, as the evaluation runs do.
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    "ipykernel>=6.29",
+]
+
+[tool.setuptools.packages.find]
+# The distributed package is `alpha`, which lives under `src/`. The previous
+# include list named packages this repository does not contain, so an
+# editable install shipped nothing.
+where = ["src"]
+include = ["alpha*"]
+
+[tool.setuptools.package-data]
+# The fr-CA retrieval lexicon is production data, not a fixture: it must
+# ship with the package.
+alpha = ["resources/*.json", "web/*", "web/fonts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"

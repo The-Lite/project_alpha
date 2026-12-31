@@ -1,0 +1,122 @@
+[
+  {
+    "brand": "Sans marque",
+    "name": "Poitrines de poulet désossées sans peau",
+    "price": 3.99,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Bœuf haché mi-maigre",
+    "price": 4.49,
+    "unit": "lb"
+  },
+  {
+    "brand": "Choix Futé",
+    "name": "Saucisses italiennes douces",
+    "price": 4.99,
+    "unit": "500 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Cuisses de poulet entières",
+    "price": 1.79,
+    "unit": "lb"
+  },
+  {
+    "brand": "Ferme Dorée",
+    "name": "Œufs gros",
+    "price": 3.49,
+    "unit": "12 unités"
+  },
+  {
+    "brand": "Nordik",
+    "name": "Yogourt grec nature",
+    "price": 4.99,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Ferme Dorée",
+    "name": "Lait 2 %",
+    "price": 4.79,
+    "unit": "2 L"
+  },
+  {
+    "brand": "Chef Maison",
+    "name": "Spaghetti",
+    "price": 1.99,
+    "unit": "900 g"
+  },
+  {
+    "brand": "Belle Récolte",
+    "name": "Flocons d'avoine à cuisson rapide",
+    "price": 3.49,
+    "unit": "1 kg"
+  },
+  {
+    "brand": "Choix Futé",
+    "name": "Riz blanc à grain long",
+    "price": 3.99,
+    "unit": "2 kg"
+  },
+  {
+    "brand": "Prairie Verte",
+    "name": "Petits pois surgelés",
+    "price": 2.99,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Choix Futé",
+    "name": "Petits pois surgelés",
+    "price": 2.29,
+    "unit": "750 g"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Brocoli",
+    "price": 1.99,
+    "unit": "unité"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Pommes de terre jaunes",
+    "price": 4.49,
+    "unit": "10 lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Bananes",
+    "price": 0.69,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Pommes McIntosh",
+    "price": 1.49,
+    "unit": "lb"
+  },
+  {
+    "brand": "Sans marque",
+    "name": "Clémentines",
+    "price": 4.99,
+    "unit": "2 lb"
+  },
+  {
+    "brand": "Boulangerie du Nord",
+    "name": "Pain blanc tranché",
+    "price": 2.79,
+    "unit": "675 g"
+  },
+  {
+    "brand": "Montclair",
+    "name": "Boisson gazeuse cola",
+    "price": 6.99,
+    "unit": "12 × 355 mL"
+  },
+  {
+    "brand": "Soleil Pur",
+    "name": "Jus d'orange sans pulpe",
+    "price": 4.49,
+    "unit": "2 L"
+  }
+]

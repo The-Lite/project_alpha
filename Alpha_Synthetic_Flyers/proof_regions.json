@@ -1,0 +1,1412 @@
+{
+ "EcoMax": [
+  {
+   "brand": "Sans marque",
+   "name": "Poitrines de poulet désossées sans peau",
+   "price": 3.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    488,
+    1255,
+    985
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bœuf haché mi-maigre",
+   "price": 4.49,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    488,
+    2490,
+    985
+   ]
+  },
+  {
+   "brand": "Choix Futé",
+   "name": "Saucisses italiennes douces",
+   "price": 4.99,
+   "unit": "500 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1017,
+    1255,
+    1514
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Cuisses de poulet entières",
+   "price": 1.79,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    1017,
+    2490,
+    1514
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 3.49,
+   "unit": "12 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1546,
+    1255,
+    2042
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 4.99,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    1546,
+    2490,
+    2042
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Lait 2 %",
+   "price": 4.79,
+   "unit": "2 L",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2074,
+    1255,
+    2571
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 1.99,
+   "unit": "900 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    2074,
+    2490,
+    2571
+   ]
+  },
+  {
+   "brand": "Belle Récolte",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 3.49,
+   "unit": "1 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2603,
+    1255,
+    3100
+   ]
+  },
+  {
+   "brand": "Choix Futé",
+   "name": "Riz blanc à grain long",
+   "price": 3.99,
+   "unit": "2 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    2603,
+    2490,
+    3100
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Petits pois surgelés",
+   "price": 2.99,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    488,
+    1255,
+    985
+   ]
+  },
+  {
+   "brand": "Choix Futé",
+   "name": "Petits pois surgelés",
+   "price": 2.29,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    488,
+    2490,
+    985
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Brocoli",
+   "price": 1.99,
+   "unit": "unité",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1017,
+    1255,
+    1514
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes de terre jaunes",
+   "price": 4.49,
+   "unit": "10 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    1017,
+    2490,
+    1514
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bananes",
+   "price": 0.69,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1546,
+    1255,
+    2042
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes McIntosh",
+   "price": 1.49,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    1546,
+    2490,
+    2042
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Clémentines",
+   "price": 4.99,
+   "unit": "2 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2074,
+    1255,
+    2571
+   ]
+  },
+  {
+   "brand": "Boulangerie du Nord",
+   "name": "Pain blanc tranché",
+   "price": 2.79,
+   "unit": "675 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    2074,
+    2490,
+    2571
+   ]
+  },
+  {
+   "brand": "Montclair",
+   "name": "Boisson gazeuse cola",
+   "price": 6.99,
+   "unit": "12 × 355 mL",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2603,
+    1255,
+    3100
+   ]
+  },
+  {
+   "brand": "Soleil Pur",
+   "name": "Jus d'orange sans pulpe",
+   "price": 4.49,
+   "unit": "2 L",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    2603,
+    2490,
+    3100
+   ]
+  }
+ ],
+ "Marche_Ruisseau": [
+  {
+   "brand": "Sans marque",
+   "name": "Contre-filet de bœuf AAA",
+   "price": 13.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    504,
+    2490,
+    1132
+   ]
+  },
+  {
+   "brand": "Maison Ruisseau",
+   "name": "Poulet entier de grain du Québec",
+   "price": 4.29,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1168,
+    846,
+    1792
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Côtelettes de porc désossées",
+   "price": 3.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    882,
+    1168,
+    1668,
+    1792
+   ]
+  },
+  {
+   "brand": "Maison Ruisseau",
+   "name": "Poitrine de dinde rôtie tranchée",
+   "price": 4.99,
+   "unit": "175 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1704,
+    1168,
+    2490,
+    1792
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 4.29,
+   "unit": "12 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1828,
+    846,
+    2452
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 6.29,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    882,
+    1828,
+    1668,
+    2452
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 4.49,
+   "unit": "500 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1704,
+    1828,
+    2490,
+    2452
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 2.79,
+   "unit": "900 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2488,
+    846,
+    3112
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Penne rigate",
+   "price": 2.89,
+   "unit": "900 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    882,
+    2488,
+    1668,
+    3112
+   ]
+  },
+  {
+   "brand": "Belle Récolte",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 4.49,
+   "unit": "1 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1704,
+    2488,
+    2490,
+    3112
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Petits pois surgelés",
+   "price": 3.79,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    504,
+    846,
+    1128
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Courge musquée",
+   "price": 0.99,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    882,
+    504,
+    1668,
+    1128
+   ]
+  },
+  {
+   "brand": "Maison Ruisseau",
+   "name": "Mesclun biologique",
+   "price": 4.99,
+   "unit": "142 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1704,
+    504,
+    2490,
+    1128
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Champignons blancs",
+   "price": 2.49,
+   "unit": "227 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1164,
+    846,
+    1788
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Poires Bosc",
+   "price": 1.99,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    882,
+    1164,
+    1668,
+    1788
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Raisins rouges sans pépins",
+   "price": 2.99,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1704,
+    1164,
+    2490,
+    1788
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Canneberges fraîches",
+   "price": 3.49,
+   "unit": "340 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1824,
+    846,
+    2448
+   ]
+  },
+  {
+   "brand": "Boulangerie du Nord",
+   "name": "Pain blanc tranché",
+   "price": 3.49,
+   "unit": "675 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    882,
+    1824,
+    1668,
+    2448
+   ]
+  },
+  {
+   "brand": "Montclair",
+   "name": "Boisson gazeuse cola",
+   "price": 8.49,
+   "unit": "12 × 355 mL",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1704,
+    1824,
+    2490,
+    2448
+   ]
+  },
+  {
+   "brand": "Soleil Pur",
+   "name": "Jus d'orange sans pulpe",
+   "price": 5.49,
+   "unit": "2 L",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2484,
+    2490,
+    3112
+   ]
+  }
+ ],
+ "FamiliPrix": [
+  {
+   "brand": "Sans marque",
+   "name": "Pilons de poulet",
+   "price": 1.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    452,
+    1253,
+    1128
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bœuf haché maigre",
+   "price": 5.49,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1297,
+    452,
+    2490,
+    1128
+   ]
+  },
+  {
+   "brand": "Maison Pop",
+   "name": "Croquettes de poulet panées",
+   "price": 9.99,
+   "unit": "1,5 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1168,
+    638,
+    2118
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Rôti de palette de bœuf",
+   "price": 5.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    678,
+    1168,
+    1255,
+    2118
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 3.79,
+   "unit": "12 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    1168,
+    1872,
+    2118
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 5.49,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1912,
+    1168,
+    2490,
+    2118
+   ]
+  },
+  {
+   "brand": "Maison Pop",
+   "name": "Fromage cheddar doux",
+   "price": 5.99,
+   "unit": "400 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2158,
+    638,
+    3108
+   ]
+  },
+  {
+   "brand": "Montclair",
+   "name": "Boisson gazeuse cola",
+   "price": 7.49,
+   "unit": "12 × 355 mL",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    678,
+    2158,
+    1255,
+    3108
+   ]
+  },
+  {
+   "brand": "Soleil Pur",
+   "name": "Jus d'orange sans pulpe",
+   "price": 4.79,
+   "unit": "2 L",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1295,
+    2158,
+    1872,
+    3108
+   ]
+  },
+  {
+   "brand": "Boulangerie du Nord",
+   "name": "Pain blanc tranché",
+   "price": 2.99,
+   "unit": "675 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1912,
+    2158,
+    2490,
+    3108
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Petits pois surgelés",
+   "price": 3.29,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    452,
+    1253,
+    1128
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Concombres anglais",
+   "price": 0.99,
+   "unit": "unité",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1297,
+    452,
+    2490,
+    1128
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Oignons jaunes",
+   "price": 2.49,
+   "unit": "5 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1168,
+    638,
+    2118
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Poivrons rouges",
+   "price": 2.99,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    678,
+    1168,
+    1255,
+    2118
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bananes",
+   "price": 0.79,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    1168,
+    1872,
+    2118
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes Gala",
+   "price": 1.29,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1912,
+    1168,
+    2490,
+    2118
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Fraises",
+   "price": 3.99,
+   "unit": "454 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2158,
+    638,
+    3108
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 2.29,
+   "unit": "900 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    678,
+    2158,
+    1255,
+    3108
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 1.49,
+   "unit": "450 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1295,
+    2158,
+    1872,
+    3108
+   ]
+  },
+  {
+   "brand": "Belle Récolte",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 3.79,
+   "unit": "1 kg",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1912,
+    2158,
+    2490,
+    3108
+   ]
+  }
+ ],
+ "Panier_Central": [
+  {
+   "brand": "Sans marque",
+   "name": "Poitrines de poulet désossées sans peau",
+   "price": 4.49,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    604,
+    2490,
+    824
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Dinde entière surgelée",
+   "price": 1.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    836,
+    2490,
+    1056
+   ]
+  },
+  {
+   "brand": "Sélection Centrale",
+   "name": "Jambon fumé tranché",
+   "price": 3.99,
+   "unit": "175 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1068,
+    2490,
+    1288
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bifteck de surlonge",
+   "price": 7.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1300,
+    2490,
+    1520
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 3.99,
+   "unit": "12 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1632,
+    2490,
+    1852
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 5.49,
+   "unit": "18 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1864,
+    2490,
+    2084
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 5.79,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2096,
+    2490,
+    2316
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 2.49,
+   "unit": "900 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2428,
+    2490,
+    2648
+   ]
+  },
+  {
+   "brand": "Belle Récolte",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 3.99,
+   "unit": "1 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2660,
+    2490,
+    2880
+   ]
+  },
+  {
+   "brand": "Sélection Centrale",
+   "name": "Riz basmati",
+   "price": 5.99,
+   "unit": "2 kg",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2892,
+    2490,
+    3112
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Petits pois surgelés",
+   "price": 3.49,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    604,
+    2490,
+    824
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes de terre jaunes",
+   "price": 4.99,
+   "unit": "10 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    836,
+    2490,
+    1056
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Carottes",
+   "price": 1.29,
+   "unit": "2 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1068,
+    2490,
+    1288
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Chou-fleur",
+   "price": 2.99,
+   "unit": "unité",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1300,
+    2490,
+    1520
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes McIntosh",
+   "price": 1.29,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1632,
+    2490,
+    1852
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Oranges navel",
+   "price": 1.49,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1864,
+    2490,
+    2084
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Ananas",
+   "price": 2.99,
+   "unit": "unité",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2096,
+    2490,
+    2316
+   ]
+  },
+  {
+   "brand": "Boulangerie du Nord",
+   "name": "Pain blanc tranché",
+   "price": 3.19,
+   "unit": "675 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2428,
+    2490,
+    2648
+   ]
+  },
+  {
+   "brand": "Montclair",
+   "name": "Boisson gazeuse cola",
+   "price": 7.99,
+   "unit": "12 × 355 mL",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2660,
+    2490,
+    2880
+   ]
+  },
+  {
+   "brand": "Soleil Pur",
+   "name": "Jus d'orange sans pulpe",
+   "price": 4.99,
+   "unit": "2 L",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2892,
+    2490,
+    3112
+   ]
+  }
+ ],
+ "Rabais_Plus": [
+  {
+   "brand": "Sans marque",
+   "name": "Cuisses de poulet entières",
+   "price": 1.49,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    516,
+    849,
+    1360
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bœuf haché mi-maigre",
+   "price": 3.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    881,
+    516,
+    1669,
+    1360
+   ]
+  },
+  {
+   "brand": "Budget+",
+   "name": "Saucisses italiennes douces",
+   "price": 3.99,
+   "unit": "500 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1701,
+    516,
+    2490,
+    1360
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Côtes levées de porc",
+   "price": 2.99,
+   "unit": "lb",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    1392,
+    644,
+    2236
+   ]
+  },
+  {
+   "brand": "Montclair",
+   "name": "Boisson gazeuse cola",
+   "price": 5.99,
+   "unit": "12 × 355 mL",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    676,
+    1392,
+    1259,
+    2236
+   ]
+  },
+  {
+   "brand": "Soleil Pur",
+   "name": "Jus d'orange sans pulpe",
+   "price": 3.99,
+   "unit": "2 L",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1291,
+    1392,
+    1874,
+    2236
+   ]
+  },
+  {
+   "brand": "Boulangerie du Nord",
+   "name": "Pain blanc tranché",
+   "price": 2.49,
+   "unit": "675 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1906,
+    1392,
+    2490,
+    2236
+   ]
+  },
+  {
+   "brand": "Ferme Dorée",
+   "name": "Œufs gros",
+   "price": 3.29,
+   "unit": "12 unités",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    60,
+    2268,
+    849,
+    3112
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec nature",
+   "price": 4.79,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    881,
+    2268,
+    1669,
+    3112
+   ]
+  },
+  {
+   "brand": "Nordik",
+   "name": "Yogourt grec vanille",
+   "price": 4.99,
+   "unit": "750 g",
+   "page": 1,
+   "image": "flyer_page_1.png",
+   "bbox_px": [
+    1701,
+    2268,
+    2490,
+    3112
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Petits pois surgelés",
+   "price": 2.77,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    516,
+    849,
+    1360
+   ]
+  },
+  {
+   "brand": "Prairie Verte",
+   "name": "Maïs en grains surgelé",
+   "price": 2.77,
+   "unit": "750 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    881,
+    516,
+    1669,
+    1360
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Brocoli",
+   "price": 1.49,
+   "unit": "unité",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1701,
+    516,
+    2490,
+    1360
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Oignons jaunes",
+   "price": 1.99,
+   "unit": "5 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    1392,
+    644,
+    2236
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Bananes",
+   "price": 0.59,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    676,
+    1392,
+    1259,
+    2236
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Clémentines",
+   "price": 3.99,
+   "unit": "2 lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1291,
+    1392,
+    1874,
+    2236
+   ]
+  },
+  {
+   "brand": "Sans marque",
+   "name": "Pommes Gala",
+   "price": 0.99,
+   "unit": "lb",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1906,
+    1392,
+    2490,
+    2236
+   ]
+  },
+  {
+   "brand": "Chef Maison",
+   "name": "Spaghetti",
+   "price": 1.88,
+   "unit": "900 g",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    60,
+    2268,
+    849,
+    3112
+   ]
+  },
+  {
+   "brand": "Belle Récolte",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 3.29,
+   "unit": "1 kg",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    881,
+    2268,
+    1669,
+    3112
+   ]
+  },
+  {
+   "brand": "Budget+",
+   "name": "Flocons d'avoine à cuisson rapide",
+   "price": 2.49,
+   "unit": "1 kg",
+   "page": 2,
+   "image": "flyer_page_2.png",
+   "bbox_px": [
+    1701,
+    2268,
+    2490,
+    3112
+   ]
+  }
+ ]
+}
